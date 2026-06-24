@@ -3,7 +3,10 @@ import react from '@vitejs/plugin-react'
 import path from 'path'
 
 // https://vitejs.dev/config/
-export default defineConfig({
+// `base` is the repo name in production so assets resolve correctly when the
+// app is served from a GitHub Pages project subpath. Dev stays at root.
+export default defineConfig(({ command }) => ({
+  base: command === 'build' ? '/workforce-ops-dashboard/' : '/',
   plugins: [react()],
   resolve: {
     alias: {
@@ -22,4 +25,4 @@ export default defineConfig({
       },
     },
   },
-})
+}))
