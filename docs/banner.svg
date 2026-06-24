@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#151a57"/>
+      <stop offset="1" stop-color="#1f40f5"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3563ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3563ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="area2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+
+  <!-- Left: identity -->
+  <g transform="translate(64,72)">
+    <g transform="translate(0,0)">
+      <rect width="56" height="56" rx="13" fill="#3563ff"/>
+      <rect x="13" y="28" width="7" height="18" rx="2" fill="#fff"/>
+      <rect x="25" y="18" width="7" height="28" rx="2" fill="#fff" opacity="0.92"/>
+      <rect x="37" y="23" width="7" height="23" rx="2" fill="#fff" opacity="0.78"/>
+    </g>
+    <text x="74" y="26" fill="#ffffff" font-size="22" font-weight="700">Workforce Ops</text>
+    <text x="74" y="48" fill="#9db2ff" font-size="13" font-weight="500">Operations Suite · 2026</text>
+
+    <text x="0" y="118" fill="#ffffff" font-size="40" font-weight="800">Workforce Operations &amp;</text>
+    <text x="0" y="162" fill="#ffffff" font-size="40" font-weight="800">Project Management</text>
+    <text x="0" y="200" fill="#c7d2fe" font-size="17" font-weight="500">Enterprise admin dashboard — metrics, Kanban tasks, directory &amp; analytics.</text>
+
+    <!-- tech pills -->
+    <g transform="translate(0,228)" font-size="13" font-weight="600">
+      <g><rect width="92" height="30" rx="15" fill="#ffffff" opacity="0.12"/><text x="46" y="20" fill="#ffffff" text-anchor="middle">React 18</text></g>
+      <g transform="translate(102,0)"><rect width="104" height="30" rx="15" fill="#ffffff" opacity="0.12"/><text x="52" y="20" fill="#ffffff" text-anchor="middle">TypeScript</text></g>
+      <g transform="translate(216,0)"><rect width="118" height="30" rx="15" fill="#ffffff" opacity="0.12"/><text x="59" y="20" fill="#ffffff" text-anchor="middle">Tailwind CSS</text></g>
+      <g transform="translate(344,0)"><rect width="92" height="30" rx="15" fill="#ffffff" opacity="0.12"/><text x="46" y="20" fill="#ffffff" text-anchor="middle">Recharts</text></g>
+      <g transform="translate(446,0)"><rect width="108" height="30" rx="15" fill="#ffffff" opacity="0.12"/><text x="54" y="20" fill="#ffffff" text-anchor="middle">Context API</text></g>
+    </g>
+  </g>
+
+  <!-- Right: stylized dashboard panel -->
+  <g transform="translate(760,56)">
+    <rect width="376" height="228" rx="16" fill="#0f1530" opacity="0.85" stroke="#2a356e" stroke-width="1"/>
+
+    <!-- metric chips -->
+    <g transform="translate(20,20)">
+      <rect width="106" height="52" rx="10" fill="#172150"/>
+      <text x="12" y="22" fill="#9db2ff" font-size="10">Employees</text>
+      <text x="12" y="42" fill="#ffffff" font-size="20" font-weight="700">18</text>
+
+      <g transform="translate(118,0)"><rect width="106" height="52" rx="10" fill="#172150"/>
+        <text x="12" y="22" fill="#9db2ff" font-size="10">Projects</text>
+        <text x="12" y="42" fill="#ffffff" font-size="20" font-weight="700">9</text></g>
+
+      <g transform="translate(236,0)"><rect width="100" height="52" rx="10" fill="#172150"/>
+        <text x="12" y="22" fill="#9db2ff" font-size="10">Done</text>
+        <text x="12" y="42" fill="#34d399" font-size="20" font-weight="700">21%</text></g>
+    </g>
+
+    <!-- mini area chart -->
+    <g transform="translate(20,92)">
+      <rect width="336" height="116" rx="10" fill="#0c1228"/>
+      <polyline points="16,86 70,64 124,72 178,40 232,52 300,26 320,26 320,100 16,100" fill="url(#area)" stroke="none"/>
+      <polyline points="16,86 70,64 124,72 178,40 232,52 300,26" fill="none" stroke="#3563ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="16,94 70,88 124,80 178,84 232,70 300,74 320,74 320,100 16,100" fill="url(#area2)" stroke="none"/>
+      <polyline points="16,94 70,88 124,80 178,84 232,70 300,74" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

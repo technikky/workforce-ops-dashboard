@@ -1,5 +1,23 @@
 # Workforce Operations & Project Management Dashboard
 
+![Workforce Operations Dashboard](docs/banner.svg)
+
+<p align="center">
+  <a href="https://technikky.github.io/workforce-ops-dashboard/"><strong>🔗 Live Demo</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#-getting-started">Getting Started</a>
+  &nbsp;·&nbsp;
+  <a href="#-architecture">Architecture</a>
+</p>
+
+<p align="center">
+  <img alt="React" src="https://img.shields.io/badge/React-18-149ECA?logo=react&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white">
+  <img alt="Recharts" src="https://img.shields.io/badge/Recharts-2-22B5BF">
+</p>
+
 An enterprise-grade, fully responsive admin dashboard for workforce operations and
 project management. Administrators get a real-time operational overview, an
 interactive task management board, a searchable employee directory, and a
@@ -8,6 +26,8 @@ browser.
 
 Built as a production-quality SPA with **React + TypeScript + Vite**, **Tailwind CSS**,
 **React Router**, **Context API**, and **Recharts**.
+
+> **▶ Try it live:** https://technikky.github.io/workforce-ops-dashboard/
 
 ---
 
