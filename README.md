@@ -16,6 +16,7 @@
   <img alt="Vite" src="https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white">
   <img alt="Recharts" src="https://img.shields.io/badge/Recharts-2-22B5BF">
+  <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-green.svg">
 </p>
 
 An enterprise-grade, fully responsive admin dashboard for workforce operations and
